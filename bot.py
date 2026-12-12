@@ -14,7 +14,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 BOT_TOKEN = os.getenv("BOT_TOKEN") or "9283179292:AAE_-y0-mN6H3ds-GDgM-gkyD-Rjvjn3aF4"
-ADMIN_CHAT_ID = os.getenv("ADMIN_CHAT_ID")
+ADMIN_CHAT_ID = os.getenv("ADMIN_CHAT_ID") or "8699193349"
 
 # ---------------------------------------------------------------------------
 # НАСТРОЙКИ МЕДИАФАЙЛОВ И КАРТИНОК
